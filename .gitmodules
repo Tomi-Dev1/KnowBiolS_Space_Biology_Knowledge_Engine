@@ -1,0 +1,6 @@
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/Tomi-Dev1/KnowBiolS_Space_App.git
+[submodule "API"]
+	path = API
+	url = https://github.com/s1m30/KnowBiolS_Space_App-API.git
